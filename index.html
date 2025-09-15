@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advinhe o Numero</title>
+    <script src="javascript.js"></script>
+</head>
+<body> 
+    <h1>Advinhe o Numero</h1>
+    <p>Bem-vindo ao jogo de adivinhação de números! O objetivo deste jogo é simples: o computador irá gerar um número aleatório entre 1 e 100, e você terá que adivinhar qual é esse número. A cada tentativa, o jogo irá fornecer dicas para ajudá-lo a chegar mais perto do número correto.</p>
+    <p>Você tem 7 tentativas, insira o valor no campo, e clique em chutar</p>
+
+    <input type="number" id="chute" min="1" max="100" placeholder="Digite seu palpite">
+    <button id="palpite" onclick="startGame()">Chutar</button>
+    
+    <p>Dicas:</p>
+    <p id="dicas"></p>
+    <p id="tentativas"></p>
+
+</body>
+</html>
